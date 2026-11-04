@@ -30,6 +30,11 @@ On 27 October 2026 Claude Opus 5.5 (Anthropic) compared printed page 64 and the 
 Both agree with the print, apart from one place on page 244 where the print has *x* and the edition *x′* in a limit
 of integration. The other pages have not had a second check by a different model.
 
+## Status
+
+A partial edition of Volume I, printed pages 1–79 and 111–267. Errors may remain; corrections are welcome through
+the [issues page](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/issues).
+
 ## Source
 
 The transcription follows the Internet Archive scan of the University of California copy,
@@ -43,11 +48,6 @@ Run `pdflatex` twice on each file in `tex/`.
 
 Maxwell's text is in the public domain. The transcription and typesetting are dedicated to the public domain under
 [CC0 1.0](LICENSE).
-
-## Earlier versions
-
-Earlier versions were published on Zenodo, [doi:10.5281/zenodo.20653107](https://doi.org/10.5281/zenodo.20653107).
-Zenodo has blocked access to our account, so please use this repository from now on.
 
 ---
 
