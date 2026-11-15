@@ -26,7 +26,7 @@ against the scan by OpenAI's Codex.
 
 ## Checks
 
-On 27 October 2026 Claude Opus 5.5 (Anthropic, effort not recorded) compared printed page 64 and the formulas of page 244 with the scan.
+On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared printed page 64 and the formulas of page 244 with the scan.
 Both agree with the print, apart from one place on page 244 where the print has *x* and the edition *x′* in a limit
 of integration. The other pages have not had a second check by a different model.
 
