@@ -21,8 +21,8 @@ This is a partial edition.
 
 ## How it was made
 
-The text was transcribed from the scan by AI: pages 1–79 by OpenAI's Codex, page by page against the scan; pages 111–267 first by OCR in a pipeline run by Claude (Anthropic) and then checked and repaired page by page
-against the scan by OpenAI's Codex.
+The text was transcribed from the scan by AI before 24 October 2026: pages 1–79 by OpenAI's Codex at reasoning effort ultra, page by page against the scan; pages 111–267 first by OCR in a pipeline run by Claude (Anthropic) at effort max and then checked and repaired page by page
+against the scan by OpenAI's Codex at reasoning effort ultra.
 
 ## Checks
 
