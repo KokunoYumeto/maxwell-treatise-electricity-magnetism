@@ -36,7 +36,7 @@ The rest was done by AI:
   Wikisource lacks, are added.
 
 The corrections to the typed text are listed in [data/corrections.tsv](data/corrections.tsv). A few tables were set anew from the
-print; their figures are not in the list.
+print, and the beginnings of the paragraphs were compared with the print line by line; these changes are not in the list.
 
 Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/issues).
 

@@ -169,6 +169,7 @@ volume	page	step	typed text	text of this edition	remark
 1	68	reading	\; dy\; dz\]	\; dy\; dz,\]	
 1	68	reading	$a\lambda, a^2\sigma$ and $a^3 \rho$ will be	$a\lambda, a^2\sigma$, and $a^3 \rho$ will be	
 1	68	reading	if a be the unit	if $a$ be the unit	
+1	68	reading	density, $a\lambda, a^2\sigma$ and $a^3 \rho$will each	density, $a\lambda, a^2\sigma$, and $a^3 \rho$ will each	
 1	69	conversion	between <math>e'</math> units of electricity at	between <math>e</math> units of electricity at	
 1	69	reading	\[\frac {ee'}{r^2}\]	\[\frac {ee'}{r^2}.\]	
 1	70	conversion	\mathfrak {C}	\mathfrak {E}	
@@ -1304,6 +1305,7 @@ volume	page	step	typed text	text of this edition	remark
 2	80	reading	between $OS$ and $OQ$	between $OB$ and $OQ$	
 2	80	reading	angle $\theta$\textsubscript{0} is will be	angle is $\theta$\textsubscript{0} will be	
 2	81	reading	\frac{1}{3} \left(1 - \frac{L^2}{X^2} \right)^{\frac{3}{2}}	\frac{1}{3} \left(1 - \frac{L^2}{D^2} \right)^{\frac{3}{2}}	
+2	81	reading	When $X$ is between $L$ and $D$⏎\[I = M	When $X$ is between $L$ and $D$,⏎\[I = M	
 2	82	reading	When X is less than	When $X$ is less than	
 2	82	reading	\[I' = \frac{1}{4} \left\{ 1 - \frac{L^2}{XD} + \sqrt{1 - \frac{L^2}{D^2}} \right\}^2.\]	\[I' = \frac{1}{4} M \left\{ 1 + \sqrt{1 - \frac{L^2}{D^2}} \right\}^2.\]	
 2	82	reading	s greater than $D$,⏎\[I' = \frac{1}{4} \left\{ 1 - \frac{L^2}{XD}	s greater than $D$,⏎\[I' = \frac{1}{4} M \left\{ 1 - \frac{L^2}{XD}	
