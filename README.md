@@ -2,7 +2,7 @@
 
 Both volumes of the first edition (Oxford: Clarendon Press, 1873) in one linked book, set in LaTeX.
 
-**[Read the book: PDF, 695 pages](pdf/Maxwell_Treatise_on_Electricity_and_Magnetism_1873.pdf)**
+**[Read the book: PDF, 693 pages](pdf/Maxwell_Treatise_on_Electricity_and_Magnetism_1873.pdf)**
 
 ## What is in it
 
