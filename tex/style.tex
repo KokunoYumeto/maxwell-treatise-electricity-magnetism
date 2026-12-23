@@ -1,0 +1,130 @@
+% The look of our reading editions, for the treatise of Maxwell and the papers of Gibbs. \Pre (the book's name in the link targets), \HeadName and \GuideLinks are set in main.tex.
+\usepackage{cmap}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,textcomp}
+\usepackage[ngerman,french,polutonikogreek,english]{babel}
+\babelhyphenation{Floris Alderliefste}
+\usepackage{amsmath,amssymb,mathtools,array,multirow,dcolumn,longtable,booktabs,graphicx,adjustbox,etoolbox,needspace,multicol,float}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,bookmarksopen=true,bookmarksopenlevel=1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage{bookmark}
+\usepackage[user,abspage,lastpage,perpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}\definecolor{Faint}{HTML}{8A9AA3}
+\hypersetup{pdflinkmargin=0pt,pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\Pre#1}
+\makeatletter
+% ---- anchors and links
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\Pre#1,level=#2]{#3}}
+\newcommand{\EqT}[1]{\ifmeasuring@\else\raisebox{1.6ex}[0pt][0pt]{\hypertarget{#1}{}}\fi}
+\newcommand{\PLink}[2]{\Go{#1}{#2\enspace p.~\PageFor{#1}}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+% ---- the head of the page: where we are, and the ways to the other parts
+\newmarks\PlaceMarks\newmarks\ArtMarks\newmarks\NewArts      % NewArts: the numbers alone, never emptied
+\newcommand{\HeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries\HeadName}\quad #1\hfil #2}\kern4pt\Rule}}
+\newcommand{\Wd@A}{Art.}\newcommand{\Wd@N}{No.}\newcommand{\Wd@S}{\textsection}
+\newcommand{\H@key}[3]{#1}\newcommand{\H@no}[3]{#2}\newcommand{\H@wd}[3]{\csname Wd@#3\endcsname}
+\newcommand{\HeadArts}{\edef\A@a{\topmarks\ArtMarks}\edef\A@b{\botmarks\ArtMarks}\ifx\A@a\@empty\edef\A@a{\firstmarks\ArtMarks}\ifx\A@a\@empty\ifx\A@b\@empty\else\edef\A@a{\firstmarks\NewArts}\fi\fi\fi\ifx\A@a\@empty\else\ifx\A@b\@empty\edef\A@b{\botmarks\NewArts}\fi\edef\A@k{\expandafter\H@key\A@a}\Go{\A@k}{\expandafter\H@wd\A@a~\expandafter\H@no\A@a}\ifx\A@a\A@b\else--\edef\A@k{\expandafter\H@key\A@b}\Go{\A@k}{\expandafter\H@no\A@b}\fi\quad\textcolor{Hairline}{\textbar}\quad\fi}
+\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
+\newcommand{\GuideLinks}{}
+\def\ps@text{\def\@oddhead{\HeadLine{\firstmarks\PlaceMarks}{\HeadArts\Go{contents}{Contents}\GuideLinks}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\HeadLine{}{\Go{contents}{Contents}\GuideLinks}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\makeatother
+
+% ---- the page numbers of the print in the margin, with a mark where a list of errata has something on the page
+\newcommand{\SideR}[1]{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 4.5mm\normalfont\sffamily\footnotesize #1}}\kern\dp\strutbox}}
+\newcommand{\Pg}[2]{\ifmmode\else\leavevmode\strut\fi\AtKey{#1}\vadjust{\SideR{\textcolor{Faint}{#2}\ifcsname Er@#1\endcsname\hskip 1.6mm\csname Er@#1\endcsname\fi}}}
+\newcommand{\PgD}[2]{\ifhmode\nobreak\else\nointerlineskip\noindent\fi\hbox{}\AtKey{#1}\vadjust{\SideR{\textcolor{Faint}{#2}\ifcsname Er@#1\endcsname\hskip 1.6mm\csname Er@#1\endcsname\fi}}\ignorespaces}      % before a formula or a table that opens a page of the print: no line of its own
+\newcommand{\PgIx}[2]{\AtKey{#1}{\sffamily\scriptsize\textcolor{Faint}{[#2]}}\enspace}
+% ---- headings
+\makeatletter
+\newdimen\Bal@w\newdimen\Bal@h\newdimen\Bal@m\newif\ifBal@
+\def\Bal@try#1{\setbox\z@\vbox{\hsize\Bal@w\@parboxrestore\centering\hyphenpenalty\@M #1\par}}
+\def\Bal@peel{\unskip\unskip\unskip\unpenalty\unskip\unskip\setbox\tw@\lastbox\ifvoid\tw@\else\setbox\tw@\hbox{\unhbox\tw@}\ifdim\wd\tw@>\Bal@m\global\Bal@m\wd\tw@\fi\expandafter\Bal@peel\fi}
+\def\Bal@longest#1{\global\Bal@m\z@\setbox\z@\vbox{\hsize\z@\@parboxrestore\centering\hyphenpenalty\@M\hfuzz\maxdimen #1\par\Bal@peel}}
+% the lines of a heading at about the same length: the narrowest measure that needs no more lines than the full one and holds the longest word
+\newcommand{\Bal}[1]{\begingroup\let\footnote\@gobble\let\Pg\@gobbletwo\let\AtKey\@gobble\Bal@longest{#1}\Bal@w\linewidth\Bal@try{#1}\Bal@h\dimexpr\ht\z@+\dp\z@+.55\baselineskip\relax\Bal@true
+  \loop\advance\Bal@w-1.5mm\relax\ifdim\Bal@w<\Bal@m\Bal@false\else\Bal@try{#1}\ifdim\dimexpr\ht\z@+\dp\z@\relax>\Bal@h\Bal@false\fi\fi\ifBal@\repeat
+  \advance\Bal@w3.5mm\ifdim\Bal@w>\linewidth\Bal@w\linewidth\fi\xdef\Bal@s{\the\dimexpr(\linewidth-\Bal@w)/2\relax}\endgroup\advance\leftskip\Bal@s\advance\rightskip\Bal@s\hyphenpenalty\@M\let\Bal@cr\\\def\\{\Bal@cr*}#1\par}
+\makeatother
+\newcommand{\NewPage}{\ifhmode\par\fi\marks\ArtMarks{}\clearpage}      % the number at the head of the page ends with the page
+\newcommand{\VolH}[3]{\NewPage\marks\PlaceMarks{#2}\noindent\Drop{#1}{0}{#3}}
+\newcommand{\PartH}[3]{\NewPage\noindent\Drop{#1}{1}{\BkTitle{#1}}{\centering\Series{#2}\par\vskip 8pt{\LARGE\color{Ink}\Bal{#3}}}\nobreak\vskip 4pt\nobreak}
+\newcommand{\ChapH}[3]{\par\addvspace{32pt plus 10pt minus 6pt}\Needspace{.3\textheight}\marks\ArtMarks{}\marks\PlaceMarks{\HdTitle{#1}}\noindent\Drop{#1}{2}{\BkTitle{#1}}{\centering{\large\color{Ink}#2\par}\nobreak\vskip 6pt{\Large\color{Ink}\interlinepenalty=10000 \Bal{#3}}}\nobreak\vskip 11pt\nobreak}
+\newcommand{\MatterH}[2]{\par\Needspace{.3\textheight}\marks\ArtMarks{}\marks\PlaceMarks{\HdTitle{#1}}\noindent\Drop{#1}{1}{\BkTitle{#1}}{\centering\Large\color{Ink}\Bal{#2}}\nobreak\vskip 11pt\nobreak}
+\newcommand{\SubH}[1]{\par\addvspace{15pt plus 4pt minus 3pt}\Needspace{4\baselineskip}{\centering\interlinepenalty=10000 \Bal{#1}}\nobreak\vskip 6pt plus 1pt\nobreak}
+\newcommand{\BkTitle}[1]{\csname Bk@#1\endcsname}\newcommand{\HdTitle}[1]{\csname Hd@#1\endcsname}
+\makeatletter
+\newcommand{\Art}[1]{\par\leavevmode\AtKey{art-#1}\bookmark[dest=\Pre art-#1,level=3]{\csname Bk@art-#1\endcsname}\marks\ArtMarks{{art-#1}{#1}{A}}\marks\NewArts{{art-#1}{#1}{A}}\textbf{#1.]}\enspace\ignorespaces}
+% ---- the papers of Gibbs: papers, sections, subsections, numbered paragraphs
+\newcommand{\PaperH}[4]{\NewPage\marks\PlaceMarks{\HdTitle{#1}}\noindent\Drop{#1}{1}{\BkTitle{#1}}{\centering{\large\color{Ink}#2\par}\nobreak\vskip 7pt{\LARGE\color{Ink}\interlinepenalty=10000 \Bal{#3}}\nobreak\vskip 7pt{\small #4\par}}\nobreak\vskip 15pt\nobreak}
+\newcommand{\SecH}[2]{\par\addvspace{25pt plus 8pt minus 6pt}\Needspace{7\baselineskip}\noindent\Drop{#1}{2}{\BkTitle{#1}}{\centering\large\bfseries\color{Ink}\interlinepenalty=10000 \Bal{#2}}\nobreak\vskip 8pt\nobreak}
+\newcommand{\HSc}[1]{{\small\MakeUppercase{#1}}}
+\newcommand{\SubsH}[2]{\par\addvspace{16pt plus 4pt minus 3pt}\Needspace{5\baselineskip}\noindent\Drop{#1}{3}{\BkTitle{#1}}{\centering\interlinepenalty=10000 \Bal{#2}}\nobreak\vskip 6pt plus 1pt\nobreak}
+\newcommand{\Num}[3]{\par\leavevmode\AtKey{#1}\marks\ArtMarks{{#1}{#2}{#3}}\marks\NewArts{{#1}{#2}{#3}}#2.\enspace\ignorespaces}
+\newcommand{\NumT}[3]{\ifmeasuring@\else\raisebox{1.6ex}[0pt][0pt]{\hypertarget{#1}{}}\fi#2.}
+\newcommand{\FootFig}[3]{\par\vskip 4pt{\centering\AtKey{fig-#1}\includegraphics[width=#2\linewidth]{figures/#1.png}\par\vskip 3pt #3\par}\vskip 4pt}
+\newcommand{\SynHead}[1]{\par\addvspace{9pt plus 3pt}\Needspace{4\baselineskip}{\centering \Bal{#1}}\nobreak\vskip 3pt\nobreak}
+\newcommand{\SynLine}[3]{\par\vskip-2pt\noindent\hbox to\linewidth{\hskip #1\relax\vtop{\advance\hsize-#1\relax\advance\hsize-15mm\parindent=0pt\hangindent=1.2em\hangafter=1\strut#2\strut}\hfil#3}\par}
+\makeatother
+% ---- figures: the picture where the text speaks of it, or at the head of the next page
+\newcommand{\Pic}[2]{\adjustbox{max width=#2\linewidth,max totalheight=.7\textheight}{\includegraphics{figures/#1.png}}}
+\newcommand{\FigOne}[3]{\begin{figure}[!htbp]\centering\AtKey{fig-#1}\Pic{#1}{#2}\par\vskip 5pt{\small #3\par}\end{figure}}
+\newcommand{\FigRow}[1]{\begin{figure}[!htbp]\centering\hbox to\linewidth{\hfil#1}\end{figure}}
+\newcommand{\FigIn}[3]{\vtop{\hsize=#2\linewidth\centering\AtKey{fig-#1}\vskip 0pt\includegraphics[width=\hsize]{figures/#1.png}\par\vskip 5pt{\small #3\par}}\hfil}
+\newcommand{\Plate}[4]{\NewPage\marks\PlaceMarks{\HdTitle{fig-#1}}\noindent\AtKey{fig-#1}\bookmark[dest=\Pre fig-#1,level=2]{\csname Bk@fig-#1\endcsname}\vbox to\textheight{\vfil{\centering{\small #3\par}\vskip 10pt\adjustbox{max width=#2\linewidth,max totalheight=.84\textheight}{\includegraphics{figures/#1.png}}\par\vskip 9pt{\small\itshape #4\par}}\vfil}}
+\setlength{\intextsep}{12pt plus 4pt minus 3pt}\setlength{\textfloatsep}{16pt plus 4pt minus 4pt}\setlength{\floatsep}{12pt plus 4pt minus 3pt}
+\renewcommand{\topfraction}{.9}\renewcommand{\bottomfraction}{.7}\renewcommand{\textfraction}{.08}\renewcommand{\floatpagefraction}{.8}\setcounter{topnumber}{3}\setcounter{totalnumber}{5}
+% ---- pieces of the text
+\newcommand{\Centre}[1]{\par\addvspace{8pt plus 2pt}\Needspace{4\baselineskip}{\centering\interlinepenalty=10000 #1\par}\nobreak\vskip 8pt plus 2pt\nobreak}
+\newcommand{\Right}[1]{\par\nobreak{\raggedleft #1\par}}
+\newcommand{\Side}[1]{\SubH{\textit{#1}}}
+\newcommand{\Orn}[1]{\par\addvspace{12pt}{\centering\textcolor{Hairline}{\rule{25mm}{.5pt}}\par}\addvspace{12pt}}
+\newcommand{\SymHead}[1]{\par\noindent\hskip.08\linewidth\hbox to.84\linewidth{\hfil\hbox to 12mm{\hss\small#1\hss}}\par\nobreak}
+\newcommand{\SymLine}[2]{\par\noindent\hskip.08\linewidth\hbox to.84\linewidth{#1\ \dotfill\ \hbox to 12mm{\hfil#2\hfil}}\par}
+\newcommand{\TocLine}[2]{\par\noindent #1\dotfill #2\par}
+\makeatletter
+\newcommand{\OnePiece}{\interlinepenalty=10000 \let\Bal@cr\\\def\\{\Bal@cr*}}      % lines that stay on one page
+\makeatother
+\newcommand{\TableOf}[2]{\par\addvspace{9pt plus 3pt}{\centering\small{\OnePiece #1\par}\nobreak\vskip 4pt #2\par}\addvspace{9pt plus 3pt}}
+\newcommand{\TableFl}[2]{\begin{table}[!htbp]\centering\small{\OnePiece #1\par}\nobreak\vskip 4pt #2\par\end{table}}      % the numbered tables: the text goes on around them
+\newcommand{\Err}[1]{\par\noindent\hangindent=2.6em\hangafter=1 #1\par}
+\newcommand{\Dit}[1]{\leavevmode\setbox0=\hbox{#1}\hbox to\wd0{\hfil\quotedblbase\hfil}}
+\newcommand{\Fac}[1]{\mathord{\vrule width.4pt height1.7ex depth.55ex\kern.08em\underline{\kern.08em#1\kern.04em}}}
+\newcolumntype{d}[1]{D{.}{.}{#1}}
+\newcolumntype{L}{>{\displaystyle}l}\newcolumntype{C}{>{\displaystyle}c}\newcolumntype{R}{>{\displaystyle}r}\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1\linewidth}}
+\newcommand{\Th}[1]{{\extrarowheight0pt\begin{tabular}{@{}c@{}}#1\end{tabular}}}\newcommand{\Zero}[1]{\smash{#1}}
+\newcommand{\TwoBrace}{\smash{\raisebox{-.5\normalbaselineskip}{$\left.\rule[-7pt]{0pt}{16pt}\right\}$}}}
+\newcommand{\Between}[1]{\smash{\raisebox{.5\normalbaselineskip}{#1}}}
+\newcommand{\FourRows}[1]{\smash{\raisebox{-1.5\normalbaselineskip}{#1$\left\{\rule[-14pt]{0pt}{30pt}\right.$}}}
+\makeatletter\renewcommand*\env@matrix{\hskip-\arraycolsep\let\@ifnextchar\new@ifnextchar\array{*\c@MaxMatrixCols C}}
+\long\def\@makefntext#1{\lineskiplimit=1.2pt\lineskip=2pt\everypar{\hangindent=1.7em\hangafter=0 }\parindent=1.2em\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
+\makeatother
+\zmakeperpage{footnote}\renewcommand{\thefootnote}{\ifnum\value{footnote}>9 \ensuremath{\ifcase\numexpr\value{footnote}-10\relax\mathsection\mathsection\or\mathparagraph\mathparagraph\or\|\|\or{*}{*}{*}\or\dagger\dagger\dagger\or\ddagger\ddagger\ddagger\fi}\else\fnsymbol{footnote}\fi}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}\setlength{\jot}{5pt}\AtBeginDocument{\abovedisplayshortskip=3pt plus 3pt}\allowdisplaybreaks[2]
+\setlength\parindent{1.35em}\setlength\parskip{4pt plus 1.5pt}\setlength\emergencystretch{3em}\setlength{\skip\footins}{13pt plus 4pt minus 9pt}
+\widowpenalty=3000 \clubpenalty=3000 \brokenpenalty=2500 \predisplaypenalty=3000 \interfootnotelinepenalty=1800 \raggedbottom \frenchspacing \hbadness=10000 \vbadness=10000
+% ---- cover, contents, appendix
+\newcommand{\Cell}[2]{\vtop{\hsize=#1\parindent=0pt\raggedright\strut#2\strut}}
+\newcommand{\PartName}[1]{\par\vskip 9pt\noindent\Series{#1}\par\vskip 4pt\Rule}
+\newcommand{\Choice}[3]{\par\vskip 3pt\noindent\hbox to\linewidth{\vtop{\hsize=112mm\parindent=0pt\raggedright\leavevmode{\large\strut\textcolor{Ink}{#1}}\par\vskip 1pt{\small\strut#2\strut\par}}\hfil\vtop{\hsize=40mm\parindent=0pt\raggedleft\sffamily\small\leavevmode\strut#3}}\par\vskip 2pt\Rule}
+\newcommand{\SRow}[2]{\par\noindent\hbox to\linewidth{\Cell{44mm}{#1}\hskip5mm\vtop{\hsize=107mm\parindent=0pt\strut#2\strut}\hfil}\par\nobreak\vskip 2pt\Rule\vskip 2pt}
+\newcommand{\MRow}[4]{\par\noindent\hbox to\linewidth{\Cell{12mm}{#1}\hskip2mm\Cell{41mm}{#2}\hskip2mm\Cell{47mm}{#3}\hskip2mm\Cell{49mm}{#4}\hfil}\par\nobreak\vskip 1pt\Rule\vskip 1pt}
+\newcommand{\MisP}[3]{\par\noindent\hangindent=1.6em\hangafter=1 #1\enspace #2\enspace\textcolor{Faint}{\(\to\)}\enspace #3\par}
+\newcommand{\KRow}[3]{\par\noindent\hbox to\linewidth{\hbox to 27mm{\small #1\hfil}\vtop{\hsize=\dimexpr\linewidth-39mm\relax\parindent=0pt\raggedright\hangindent=1em\hangafter=1\strut#2\strut}\hfil\Go{#3}{\PageFor{#3}}}\par}
+\newcommand{\TocArt}[3]{\par\noindent\hbox to\linewidth{\hbox to 13mm{\hfil#1\hskip 3mm}\vtop{\hsize=\dimexpr\linewidth-25mm\relax\parindent=0pt\raggedright\hangindent=1em\hangafter=1\strut#2\strut}\hfil\Go{#3}{\PageFor{#3}}}\par}
+\newcommand{\TocHd}[3]{\par\addvspace{11pt plus 3pt}\Needspace{5\baselineskip}\noindent{\small\color{Ochre}\sffamily\bfseries #1}\par\nobreak\noindent\hbox to\linewidth{\vtop{\hsize=\dimexpr\linewidth-14mm\relax\parindent=0pt\raggedright\leavevmode{\large\color{Ink}\strut#2\strut}}\hfil\Go{#3}{\PageFor{#3}}}\par\nobreak\vskip 2pt\Rule\nobreak\vskip 3pt}
+\newenvironment{IxCols}{\begin{multicols}{2}\small\raggedright\parskip=0pt\hyphenpenalty=200 }{\end{multicols}}
+\newcommand{\Ix}[1]{\par\noindent\hangindent=2.2em\hangafter=1 #1\par}
+\newcommand{\PRow}[4]{\par\vskip 3pt\noindent\hbox to\linewidth{\hbox to 15mm{\hfil#1\hskip 3mm}\vtop{\hsize=\dimexpr\linewidth-29mm\relax\parindent=0pt\raggedright\strut#2\strut\par\if\relax\detokenize{#3}\relax\else{\footnotesize\textcolor{Faint}{\strut#3\strut}\par}\fi}\hfil\Go{#4}{\PageFor{#4}}}\par}
+\newcommand{\TocSec}[3]{\par\noindent\hbox to\linewidth{\hskip #1\relax\vtop{\advance\hsize-#1\relax\advance\hsize-13mm\parindent=0pt\raggedright\hangindent=1em\hangafter=1\strut#2\strut}\hfil\Go{#3}{\PageFor{#3}}}\par}

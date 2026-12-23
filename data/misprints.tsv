@@ -1,0 +1,64 @@
+volume	page	place	printed	should be
+1	16	note	\textit{Raümlicher}	\textit{Räumlicher}
+1	77	(11), first integral	$\cos e$	$\cos\epsilon$
+1	94	Art. 92	the the component	the component
+1	101	after the first integral	the values of $u$ and $v$	the values of $u$ and $V$
+1	108	(2), first term	$\frac{d}{dy}K\frac{dV}{dx}$	$\frac{d}{dx}K\frac{dV}{dx}$
+1	164	after (30)	the coefficient of $\mu_i$	the coefficient of $\mu^i$
+1	168	energy of the double point	$\frac{1}{2}h^2\frac{d^2V}{dh_1^2}$	$\frac{1}{2}h_1^2\frac{d^2V}{dh_1^2}$
+1	170	after (55)	$r_jY_j$	$r^jY_j$
+1	173	surface-integral of the square, last factor	$r_iY_i^{(\sigma)}$	$r^iY_i^{(\sigma)}$
+1	209	charge at the inverse of $C'$	$\sqrt{\alpha^2+\beta^2}$	$\sqrt{\alpha'^2+\beta'^2}$
+1	228	end of the proof	$x+x''$	$x'+x''$
+1	231	sum of the two second derivatives	$\frac{dV}{dy'^2}$	$\frac{d^2V}{dy'^2}$
+1	234	(11), first line	$e^{-\rho^0}$	$e^{-\rho_0}$
+1	237	after (1)	$x$ and $y$	$x_1$ and $y_1$
+1	241	(20), numerator	$e^{\frac{x}{b}}$	$e^{\frac{x'}{b}}$
+1	244	end of Art. 200	to $x=+\infty$	to $x'=+\infty$
+1	245	(35), second line	$\frac{d\psi}{dx}dx$	$\frac{d\psi}{dx'}dx'$
+2	17	potential energy of the magnet	no number	(9)
+2	60	(1), second equation	$q_1h_2$	$q_1\beta$
+2	85	line 5	$\theta_2-\beta$	$\theta_2-\beta_0$
+2	106	moment of the torsion	$r(\alpha-\alpha_0-\theta)$	$\tau(\alpha-\alpha_0-\theta)$
+2	158	(34), third line	$(P'-A)'$	$(P'-A')$
+2	160	(40)	$\frac{dr}{ds\,ds'}$	$\frac{d^2r}{ds\,ds'}$
+2	161	(42)	$ii\,ds\,ds'$	$ii'\,ds\,ds'$
+2	191	(15), first bracket	$\frac{dT_{\dot q}}{d\dot q}-p_1$	$\frac{dT_{\dot q}}{d\dot q_1}-p_1$
+2	192	(21), second term	$p_2\dot q$	$p_2\dot q_2$
+2	209	second circuit	$Ry_2$	$R_2y_2$
+2	225	(9)	$a\frac{dy}{dx}$	$a\frac{dy}{ds}$
+2	247	(9)	$+\,b\beta)+c\gamma)$	$+\,b\beta+c\gamma)$
+2	254	before (13)	$\frac{dP_{yx}}{dx}+\frac{dP_{zx}}{dx}$	$\frac{dP_{yx}}{dy}+\frac{dP_{zx}}{dz}$
+2	254	(15), last line	$P_{yz}=\frac{1}{4\pi}b\alpha$	$P_{yx}=\frac{1}{4\pi}b\alpha$
+2	256	second line for $X$, last bracket	$-\,\gamma\frac{d\alpha}{dz}$	$+\,\gamma\frac{d\alpha}{dz}$
+2	273	(13)	$\frac{d}{dr}\left(r\frac{d\chi}{dr}\right)$	$r\frac{d}{dr}\left(r\frac{d\chi}{dr}\right)$
+2	277	Art. 672, last formula	$\phi=\frac{3}{8\pi}Ma\cos\theta$	$\phi=-\frac{3}{8\pi}Ma\cos\theta$
+2	282	(22), first term	$\frac{c_2+l-r}{c_2}$	$\frac{c_1+l-r}{c_1}$
+2	289	(25)	$\log\frac{c^2}{a_1a_1'}$	$\log\frac{b^2}{a_1a_1'}$
+2	292	(7)	$\frac{\pi}{\rho}\frac{dT_1}{dt}$	$\frac{\pi}{\rho}\frac{1}{2^2}\frac{dT_1}{dt}$
+2	300	second series	$\frac{z^i}{z^i}$	$\frac{c^i}{z^i}$
+2	305	second line for $\overline{P}$	$\frac{1}{960}$	$\frac{1}{1920}$
+2	316	Art. 710, first formula	$G_2g_2Q_1'(\theta)$	$G_2g_2Q_2'(\theta)$
+2	325	Art. 720, second formula	$\frac{N}{Yy^2}$, $x^3-a_1^3$	$\frac{N}{Y^2y^2}$, $x^3-a^3$
+2	337	Art. 732	$k$ times its velocity	$2k$ times its velocity
+2	341	Art. 740	amplitude $\alpha$	amplitude $c$
+2	349	(21)	$-ve^{-\lambda}$	$-v_0e^{-\lambda}$
+2	349	(27)	$KQ-\theta_3e^{-2\lambda}$	$KQ+\theta_3e^{-2\lambda}$
+2	359	after (9)	Art. 768	Art. 748
+2	365	(8), numerator	$Mg(\omega-\dot\phi)$	$MG(\omega-\dot\phi)$
+2	373	Art. 774	$\pi=\frac{H}{G}\tan\phi$	$\gamma=\frac{H}{G}\tan\phi$
+2	376	(5)	$\frac{t}{2(R_1+R_2)}$	$\frac{T}{2(R_1+R_2)}$
+2	379	before (8)	in equation (8)	in equation (6)
+2	387	Art. 786	Art. 793	Art. 784
+2	389	(16)	$w=\frac{K}{4\pi}R$	$h=\frac{K}{4\pi}R$
+2	390	(18), third equation	$\frac{d^2F}{dt^2}$	$\frac{d^2H}{dt^2}$
+2	393	(5), third line	$\frac{n}{b^2}$	$\frac{n}{c^2}$
+2	411	(16)	$r^2(A_0q^2-\ldots)$, $r^2Q$	$\frac{1}{2}r^2(A_0q^2-\ldots)$, $\frac{1}{2}r^2Q$
+2	411	before (17)	Art. 820, equation (6)	Art. 819, equation (6)
+2	412	(24) and (25)	$4\pi C$	$4\pi^2C$
+2	413	last line	Art. 826, equations (10), (11)	Art. 827, equations (10), (11)
+2	430	note	\textit{inbesondere}	\textit{insbesondere}
+2	431	Art. 855	$\cos e$	$\cos\epsilon$
+2	440	Index, Electric displacement	328--324	328--334
+2	443	Index	Quinke; crcularly-polarized	Quincke; circularly-polarized
+2	444	Index	Thalèn	Thalén

@@ -1,53 +1,67 @@
-# James Clerk Maxwell, *A Treatise on Electricity and Magnetism*, Volume I (1873) — printed pages 1–79 and 111–267
+# James Clerk Maxwell, *A Treatise on Electricity and Magnetism* (1873)
 
-Parts of Volume I of the first edition of Maxwell's *Treatise on Electricity and Magnetism* (Oxford: Clarendon
-Press, 1873), typeset in LaTeX from the printed text.
+Both volumes of the first edition (Oxford: Clarendon Press, 1873) in one linked book, set in LaTeX.
 
-| Printed pages | Contents | PDF | LaTeX |
-| --- | --- | --- | --- |
-| 1–79 | Preliminary chapter; Part I, Arts. 1–77 | [PDF](pdf/Maxwell_Treatise_Vol1_pp001-079.pdf) (79 pages) | [LaTeX](tex/Maxwell_Treatise_Vol1_pp001-079.tex) |
-| 111–267 | Part I, Arts. 100–217 (both ends mid-article) | [PDF](pdf/Maxwell_Treatise_Vol1_pp111-267.pdf) (117 pages) | [LaTeX](tex/Maxwell_Treatise_Vol1_pp111-267.tex) |
+**[Read the book: PDF, 689 pages](pdf/Maxwell_Treatise_on_Electricity_and_Magnetism_1873.pdf)**
 
-## Completeness
+## What is in it
 
-This is a partial edition.
-
-- Included: printed pages 1–79 and 111–267 of Volume I.
-- Not yet included: pages 80–110 and from page 268 to the end of Volume I, and all of Volume II.
-- Figures 1–4 (pages 28–31) are reproduced from the scan. The figures in the text of pages 111–267 are redrawn
-  in LaTeX (TikZ); Fig. 6 is computed from Maxwell's construction rather than copied. The full-page plates at the end
-  of the volume (the figures with Roman numerals) are not included; the text refers to them by number.
-- The readers do not mark the page breaks of the print; page references in the text refer to the 1873 volume.
+- The whole text of both volumes: the preface, the preliminary chapter, Parts I to IV with their 866 articles, Maxwell's
+  lists of errata, his index, the figures and the twenty plates.
+- Links: where Maxwell names an article, an equation, a figure or a chapter, the number leads there. The page numbers of the
+  1873 edition stand in the margin.
+- An appendix with a list of Maxwell's notation and what the signs are called today, and a list of 63 misprints of 1873
+  that are not in Maxwell's own errata. The text keeps them as printed; a letter in the margin leads to the list.
 
 ## How it was made
 
-The text was transcribed from the scan by AI before 24 October 2026: pages 1–79 by OpenAI's Codex at reasoning effort ultra, page by page against the scan; pages 111–267 first by OCR in a pipeline run by Claude (Anthropic) at effort max and then checked and repaired page by page
-against the scan by OpenAI's Codex at reasoning effort ultra.
+Volunteers of [Wikisource](https://en.wikisource.org/wiki/Index:A_Treatise_on_Electricity_and_Magnetism_-_Volume_1.djvu) typed
+both volumes and proofread most of the pages. This edition is built on their work; the last pages of the PDF name them.
 
-## Checks
+The rest was done by AI:
 
-On 27 October 2026 Claude Opus 5.5 (Anthropic) at effort max compared printed page 64 and the formulas of page 244 with the scan.
-Both agree with the print, apart from one place on page 244 where the print has *x* and the edition *x′* in a limit
-of integration. The other pages have not had a second check by a different model.
+- Claude Opus 5.6 (Anthropic) at effort max compared the 204 pages of Volume II that no volunteer had proofread with the page
+  images, text and formulas (370 corrections), typed the printed lists of errata, turned the whole text into LaTeX and put
+  right some 540 slips of typing on the way.
+- Claude Sonnet 5.6 (Anthropic) at effort medium read every page of both volumes beside the image of the printed page. This led
+  to about 1,100 more corrections, most of them in formulas. Claude Opus 5.6 at effort max entered them and looked at the
+  print wherever the case was not plain.
+- To test the reading, errors had been planted in the text beforehand; more than 99 in a hundred of them were found. When
+  48 pages taken at random were read again after the corrections, one wrong word and a few trifles of type came to light,
+  and these are corrected too.
+- The figures are cut from the page images. Eight figures of Volume II and the plate with Fig. XVII, which the text at
+  Wikisource lacks, are added.
 
-## Status
+The corrections to the typed text are listed in [data/corrections.tsv](data/corrections.tsv). A few tables were set anew from the
+print; their figures are not in the list.
 
-A partial edition of Volume I, printed pages 1–79 and 111–267. Errors may remain; corrections are welcome through
-the [issues page](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/issues).
+Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/issues).
 
-## Source
+## Files
 
-The transcription follows the Internet Archive scan of the University of California copy,
-[electricandmagne01maxwrich](https://archive.org/details/electricandmagne01maxwrich).
+| | |
+| --- | --- |
+| [pdf/](pdf/) | the book |
+| [tex/](tex/) | the LaTeX source: `main.tex` with the two volumes in `volume1.tex` and `volume2.tex`, and the figures. Run `pdflatex main.tex` three times. |
+| [data/misprints.tsv](data/misprints.tsv) | the misprints of the edition of 1873: volume, page, place, what is printed, what it should be |
+| [data/corrections.tsv](data/corrections.tsv) | the corrections to the text typed at Wikisource: volume, page of the print, step, typed text, text of this edition. The steps are the comparison of the 204 pages, the conversion (both quoted in the markup of Wikisource) and the reading (quoted in LaTeX); ⏎ is a new line. |
 
-## Building
+This book replaces an earlier partial edition (Volume I, pp. 1–79 and 111–267), which stays in the [history of this repository](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/tree/5a17721f9109e4b5d657f9d7a5d1fb200511731e).
 
-Run `pdflatex` twice on each file in `tex/`.
+## Sources
+
+Page images of the Internet Archive, from the University of California:
+[Volume I](https://archive.org/details/electricandmagne01maxwrich), [Volume II](https://archive.org/details/electricandmagne02maxwrich)
+and [another copy of Volume II](https://archive.org/details/electricandmag02maxwrich) for the plate with Fig. XVII. Typed text:
+Wikisource, [Volume I](https://en.wikisource.org/wiki/Index:A_Treatise_on_Electricity_and_Magnetism_-_Volume_1.djvu) and
+[Volume II](https://en.wikisource.org/wiki/Index:A_Treatise_on_Electricity_and_Magnetism_-_Volume_2.djvu).
 
 ## Rights
 
-Maxwell's text is in the public domain. The transcription and typesetting are dedicated to the public domain under
-[CC0 1.0](LICENSE).
+Maxwell's treatise is in the public domain. The text typed at Wikisource is under the licence
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and this edition, which is built on it, is published under the
+[same licence](LICENSE). The style file (`tex/style.tex`), the notation list and the list of misprints are dedicated to the
+public domain under [CC0 1.0](LICENSE-CC0).
 
 ---
 
