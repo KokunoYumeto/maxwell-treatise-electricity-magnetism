@@ -1,64 +1,236 @@
 volume	page	place	printed	should be
 1	16	note	\textit{Raümlicher}	\textit{Räumlicher}
 1	77	(11), first integral	$\cos e$	$\cos\epsilon$
+1	82	(26)	$+\,4\pi\sigma$	$-\,4\pi\sigma$ (by (25))
+1	87	values of $\frac{dV_1}{d\nu}$ and $\frac{dV_2}{d\nu}$	$K_1-K_2$	$K_2-K_1$ (by the line before)
 1	94	Art. 92	the the component	the component
 1	101	after the first integral	the values of $u$ and $v$	the values of $u$ and $V$
 1	108	(2), first term	$\frac{d}{dy}K\frac{dV}{dx}$	$\frac{d}{dx}K\frac{dV}{dx}$
+1	118	before (18)	$\frac{2Q''}{E_1}$	$\frac{2Q''}{E_1^2}$
+1	118	(18)	$\frac{E_1}{2Q''}$	$\frac{E_1^2}{2Q''}$
+1	138	last formula	$\cos(\theta+\alpha)$	$\cos(\theta+\alpha_1)$
+1	152	both formulas for $E_1$	$B-A$	$A-B$ (by p.~150)
+1	156	before the value of $E_3$	electricity on $A$	electricity on $C$ (by what follows)
 1	164	after (30)	the coefficient of $\mu_i$	the coefficient of $\mu^i$
+1	164	(36)	$\vartheta_i^{(\sigma)}$	$\frac{\vartheta_i^{(\sigma)}}{\nu^\sigma}$
+1	165	(40), denominator	$2^{2\sigma}$	$2^{2n}$
+1	167	(47)	$+\,4\pi\sigma$	$-\,4\pi\sigma$
 1	168	energy of the double point	$\frac{1}{2}h^2\frac{d^2V}{dh_1^2}$	$\frac{1}{2}h_1^2\frac{d^2V}{dh_1^2}$
 1	170	after (55)	$r_jY_j$	$r^jY_j$
+1	173	value of $r^iY_i^{(\sigma)}$, denominator	$2^\sigma$	$2^{2\sigma}$
 1	173	surface-integral of the square, last factor	$r_iY_i^{(\sigma)}$	$r^iY_i^{(\sigma)}$
+1	178	(73), first line	$\frac{dV}{dr}-\frac{dU}{dr}$	$-\frac{dV}{dr}-\frac{dU}{dr}$
+1	178	(73), second line	$3a^3A_1rY_1$, $(2i+1)a^{2i+1}A_iY_i$	$3A_1Y_1$, $(2i+1)a^{i-1}A_iY_i$
+1	179	(75), third line	$B_ja^{-j+1}$	$B_ja^{-(j+1)}$
+1	180	(81)	$4\pi a\sigma$	$4\pi a^2\sigma$
+1	182	(10), both lines	$\frac{dV}{d\alpha}$	$-\frac{dV}{d\alpha}$ (by (9))
+1	184	(17)	$\int_0^\psi\ldots=F(k\psi)$	$\int_\psi^{\frac{\pi}{2}}\ldots=F(k)-F(k\psi)$ (by (7) and (29); Art.~152 uses the form as printed)
+1	185	(20), (21), (23)	$V_1-V_2$	$V_2-V_1$ (by (18), (19), (22))
+1	187	(34), $\cos\phi$	$\frac{e^\beta-e^{-\beta}}{e^\beta+e^{-\beta}}$	$-\frac{e^\beta-e^{-\beta}}{e^\beta+e^{-\beta}}$ (by (33))
+1	187	before (36)	$\gamma$ is reduced to $\psi$, so that $\lambda_3=c\,\mathrm{cosec}\,\gamma$	to $\frac{\pi}{2}-\psi$, so that $\lambda_3=c\sec\gamma$ (by (36))
+1	188	(40)	$\frac{\pi-2\theta}{4}$	$\frac{\pi+2\theta}{4}$
+1	188	after (42)	$\frac{\pi-2\psi}{4}$	$\frac{\pi+2\psi}{4}$
+1	188	(45), denominator	$2B$	$B$
+1	189	(46)	$\log\frac{A}{B}$, $\log A-\log B$	$\log\frac{2A}{B}$, $\log 2A-\log B$
+1	190	after (54)	$r_iQ_i$	$r^iQ_i$
 1	209	charge at the inverse of $C'$	$\sqrt{\alpha^2+\beta^2}$	$\sqrt{\alpha'^2+\beta'^2}$
+1	212	value of $Q_s'$	$Pe^{s\varpi-u}$	$-Pe^{s\varpi-u}$
+1	216	value of $\sin h\cdot\alpha$	$\frac{k}{a}$	$-\frac{k}{a}$ (by the value of $p$)
+1	216	value of $P$	$k\frac{1}{\sin h\alpha}$	$-k\frac{1}{\sin h\alpha}$
+1	218	values of $k$	$a\sin h\alpha=b\sin h\beta$ $=c\frac{\sin h\alpha\sin h\beta}{\sin h\varpi}$	$-a\sin h\alpha=b\sin h\beta$ $=-c\frac{\sin h\alpha\sin h\beta}{\sin h\varpi}$
+1	218	$\frac{dq_{aa}}{dc}$, numerator	$sc-a\cos h\beta$	$sc+b\cos h\beta$
+1	218	$\frac{dq_{bb}}{dc}$, numerator	$sc+b\cos h\alpha$	$sc+a\cos h\alpha$
+1	219	$\frac{dq_{ab}}{dc}$, second term, denominator	$c^2(c^2-a^2-b^2)$	$c^2(c^2-a^2-b^2)^2$
+1	220	$E_b$, second sum	$\sum_{s=-1}^{s=-\infty}$	$\sum_{s=1}^{s=\infty}$
+1	220	value of $a\log_e2$	$1.0986a$	$0.6931a$
+1	223	value of $V$	$\frac{2\pi\rho'}{f}$	$2\pi\rho'f$
 1	228	end of the proof	$x+x''$	$x'+x''$
 1	231	sum of the two second derivatives	$\frac{dV}{dy'^2}$	$\frac{d^2V}{dy'^2}$
 1	234	(11), first line	$e^{-\rho^0}$	$e^{-\rho_0}$
+1	235	(14)	$E\log(\ldots)-E\log(\ldots)$ $+2E(\alpha_1-\alpha_0)$	$-E\log(\ldots)+E\log(\ldots)$ $-2E(\alpha_1-\alpha_0)$ (by (11))
+1	235	after (14)	$2E\log r'$	$-2E\log r'$
+1	235	(16)	$\frac{1}{2\pi}\int$	$-\frac{1}{2\pi}\int$ (as printed, a constant $V$ gives $\phi=-V$)
 1	237	after (1)	$x$ and $y$	$x_1$ and $y_1$
+1	241	(16)	$\frac{1}{2\pi}$, twice	$\frac{1}{\pi}$ (for both sides of the plate, as in (38), p.~245)
+1	241	(19), end	$-$ \&c.	$+$ \&c.
 1	241	(20), numerator	$e^{\frac{x}{b}}$	$e^{\frac{x'}{b}}$
+1	242	density on the positive side	$\frac{1}{2^{n+1}}$	$\frac{1}{2^{2n+1}}$ (by (20))
 1	244	end of Art. 200	to $x=+\infty$	to $x'=+\infty$
+1	245	first formula	$\frac{d\psi}{dx'}$	$-\frac{d\psi}{dx'}$
 1	245	(35), second line	$\frac{d\psi}{dx}dx$	$\frac{d\psi}{dx'}dx'$
+1	245	(37), first term	$\frac{1}{16}\frac{B}{R}$	$-\frac{1}{16}\frac{B}{R}$ (by (36))
+1	245	Art. 201	at a distance $a$	at a distance $A$ (by p.~246)
+1	247	the plane	$k\psi=\pi$	$\psi=\pi$
+1	247	charges of the two sides	$-ck\phi_1$, $ck\phi_2$	$-\frac{1}{4\pi}ck\phi_1$, $\frac{1}{4\pi}ck\phi_2$
+1	248	attraction, both lines	$4\pi b^2$	$8\pi b^2$ (by the value of $C$, p.~247)
+1	248	attraction, first line	$e^{-\frac{a}{A}}$	$e^{-\frac{a}{A}-1}$
+1	248	(2)	$1+2r\cos\theta+r^2$	$1-2r\cos\theta+r^2$ (by (3))
+1	249	after (5)	constant force $-\frac{4\pi\lambda'}{a}$	$\frac{4\pi\lambda'}{a}$ (by (5))
+1	249	before (7)	$b_2$ is a negative quantity	$-b_2$ is a negative quantity
+1	249	(7)	$-\frac{4\pi b_2}{a}(\lambda-\lambda')+C$	$\frac{4\pi b_2}{a}\lambda'+C$ (by (5))
+1	250	(10)	$-\frac{dV_2}{db_2}=-\frac{4\pi}{a}(\lambda-\lambda')$	$\frac{dV_2}{db_2}=\frac{4\pi}{a}\lambda'$
+1	250	(12), (13) and the three results after them	$2b_1b_2$, $2b_2$, $2b_1$	$b_1b_2$, $b_2$, $b_1$ (slip of the author; (23), p.~252, agrees)
+1	253	first formula	$\beta_1\beta_2$	$b_1b_2$ (by (23), p.~252)
+1	258	conductors with the potential $U$ and the charge $x$	$A$ and $O$ (twice), $A$ and $C$	$A$ and $D$
+1	258	charge carried from $C$ to $D$	$-QV$	$-Q'V$
+1	258	values of $U_n$ and $V_n$	no factor on the right	factor $\frac{1}{2}$
+1	258	ratio of the potentials	$p$ to $-q$	$q$ to $-p$ (since $pU+qV$ disappears)
+1	264	value of $M$	$\frac{1}{4\pi^2}IT^2$	$\frac{4\pi^2I}{T^2}$
+1	269	note, second value of $Q$, last term	$\frac{R+R'}{D}$	$\frac{R+R'}{4\pi D}$ (follows from the slip on p.~281)
+1	269	note, corrected value of $A$, last term	$8(R+R')$	$\frac{2}{\pi}(R+R')$
+1	280	after the value of $\omega$	considerably less than $\alpha$	considerably less than $a$
+1	281	value of $Q$	$4\pi a\sigma'c$	$a\sigma'c$ (slip of the author)
+1	281	ratio of the charges	$1+8\frac{z}{r}\log\frac{8\pi r}{z}$	$1+\frac{2}{\pi}\frac{z}{r}\log\frac{8\pi r}{z}$
+1	334	(6)	$K_{pq}E_{p1}$	$K_{p1}E_{p1}$
+1	339	flow through $ABC$	$\frac{1}{2}r\frac{\gamma}{lmn}$	$\frac{1}{2}r^2\frac{\gamma}{lmn}$
+1	347	(13), third line	$-\,R_1T_1$	$+\,R_1T_1$
+1	355	(8)	$dR_1$	$R_1$
+1	368	(12), $E''$	$\frac{2k_3}{k_2+k_1}$	$\frac{2k_3}{k_3+k_2}$
+1	377	(9)	$4\pi k$	$4\pi k_1$
+1	380	(30)	$\frac{E_0}{4\pi R}(\ldots)-E_0CR$	$-\frac{E_0}{4\pi R}(\ldots)+E_0CR$ (by (29) and (31))
+1	384	(5)	$2\rho_1$	$\frac{\rho_1}{2\pi}$
+1	400	value of $D'-D$	$(G-B)\{\ldots\}$ $=(B-G)\{\ldots\}$	$(B-G)\{\ldots\}$ $=(G-B)\{\ldots\}$
+1	400	sign of $D'-D$	the same as of $B-G$	the same as of $G-B$ (the conclusion in the text is right)
+1	409	value of $Q$ by the current	$RS\frac{dQ}{dt}$	$-RS\frac{dQ}{dt}$
+1	413	line 2	effects	affects
+1	413	values of $x_0$ and $x_1$	as printed	interchanged (with the key down $\beta=0$)
+1	416	ratio of the resistances	1 to 70.7	1 to .707
+1	416	constant for copper	$0.22751$	$0.29751$ ($r=1$ at 0$^\circ$C)
 2	17	potential energy of the magnet	no number	(9)
+2	31	potential due to the element	$\frac{m}{r^2}\frac{dr}{ds}\,ds$	$-\frac{m}{r^2}\frac{dr}{ds}\,ds$
+2	32	first line for $V$	$\int\frac{m}{r^2}\frac{dr}{ds}\,ds$	$-\int\frac{m}{r^2}\frac{dr}{ds}\,ds$
+2	36	second surface-integral for $F$	$m\frac{d\phi}{dz}-n\frac{d\phi}{dy}$	$n\frac{d\phi}{dy}-m\frac{d\phi}{dz}$
+2	37	$\omega$ in rectangular coordinates	$\frac{z-\zeta}{r^3}$	$\frac{z-\zeta}{r^3\sin^2\theta}$
+2	39	(6), first row	$\xi-x$, $\eta-y$, $\zeta-z$	$x-\xi$, $y-\eta$, $z-\zeta$ (by (10))
+2	41	(8)	$\frac{\xi-x}{r^3}$	$\frac{x-\xi}{r^3}$
+2	57	(12)	$B_3=4\pi\kappa i(\ldots)$	$B_3=-4\pi\kappa i(\ldots)$ (by (3))
+2	58	(13)	$S_ir$	$S_ir^i$
+2	58	(15), last line	$B_3=4\pi\kappa(\ldots)$	$B_3=-4\pi\kappa(\ldots)$
+2	59	(18), last line	$B_3=\frac{4\pi\kappa}{3+4\pi\kappa}\ldots$	$B_3=-\frac{4\pi\kappa}{3+4\pi\kappa}\ldots$
 2	60	(1), second equation	$q_1h_2$	$q_1\beta$
+2	61	(10)	$\frac{2}{3}\pi$	$\frac{4}{3}\pi^2$ (the errata give only $\pi^2$)
+2	64	(3), three times	$2\pi abc$	$-4\pi abc$ (by (15))
+2	64	(5)	$-I(\ldots)$	$I(\ldots)$
+2	64	before (6)	$\alpha$, $\beta$, $\gamma$	$X$, $Y$, $Z$
+2	64	(6)	$Xx+Yy+Zz$	$-(Xx+Yy+Zz)$ (by (7))
+2	65	(14), first line	$\frac{1-e^2}{2e^2}$	$\frac{1-e^2}{2e^3}$
+2	68	value of $M$	$\pi^2a\kappa X$	$\pi a^2\kappa X$
+2	69	values of $E$ and $X$, and force on unit of volume	no factor	factor $\frac{1}{2}$ (slip of the author; by (1), p.~252)
 2	85	line 5	$\theta_2-\beta$	$\theta_2-\beta_0$
+2	95	(7), right side	$\tau(\ldots)$	$-\tau(\ldots)$ (by (6))
+2	95	(8), value of $\tau'$	$\frac{\zeta_1-\zeta_2}{\ldots}$	$-\frac{\zeta_1-\zeta_2}{\ldots}$
+2	95	after (8)	equation (7) becomes	equation (6) becomes
+2	100	value of $A_2$, denominator	$r_1^2-r_2^2$	$D_1r_1^5-D_2r_2^5$
 2	106	moment of the torsion	$r(\alpha-\alpha_0-\theta)$	$\tau(\alpha-\alpha_0-\theta)$
+2	110	(13)	$MH\cos\theta'$	$-MH\cos\theta'$ (by (12))
+2	110	(14)	$MH_0$	$-MH_0$
+2	111	Art. 460, value put for $\delta$	$\delta+\delta_0$	$\delta'+\delta_0$
+2	113	(3), second line, (5), (6), (7)	$-\,mga$, $-\,2mga$	$mga$, $2mga$ (by (1))
+2	114	(11), (12)	$M'I'$	$M'I$
+2	114	(13), right side	$2mga$	$-\,2mga$
+2	114	after (13)	adding (8)	adding (7)
+2	118	the two values of $M$	$Hr_1^3D_1$, $\frac{dZ}{d\theta}r_2^3D_2$	with the factor $\frac{1}{2}$ (by (8), p.~113)
+2	120	(3)	$a\int$	$-a\int$ (by the errata to (2))
+2	121	(4), (5), (6)	$a\int$, $a(\ldots)$	$-a\int$, $-a(\ldots)$
+2	156	(21)	$+\,Q$	$-\,lQ$ (by (19))
+2	158	(32)	$F'-F$	$F-F'$ (by (27))
+2	158	(33), (34), terms with $F$, $G$, $H$, $F'$, $G'$, $H'$	as printed	with the opposite signs
 2	158	(34), third line	$(P'-A)'$	$(P'-A')$
 2	160	(40)	$\frac{dr}{ds\,ds'}$	$\frac{d^2r}{ds\,ds'}$
 2	161	(42)	$ii\,ds\,ds'$	$ii'\,ds\,ds'$
+2	190	(7), second line	$dq$	$\delta q$
 2	191	(15), first bracket	$\frac{dT_{\dot q}}{d\dot q}-p_1$	$\frac{dT_{\dot q}}{d\dot q_1}-p_1$
 2	192	(21), second term	$p_2\dot q$	$p_2\dot q_2$
 2	209	second circuit	$Ry_2$	$R_2y_2$
+2	223	(5)	$G\frac{d}{dy}\frac{\delta y}{\delta t}$	$G\frac{d}{dx}\frac{\delta y}{\delta t}$
+2	225	(6), last integral	no factor	factor $i_2$
 2	225	(9)	$a\frac{dy}{dx}$	$a\frac{dy}{ds}$
+2	235	(7)	$+\,\frac{d\chi}{dx}$, $+\,\frac{d\chi}{dy}$, $+\,\frac{d\chi}{dz}$	$-\,\frac{d\chi}{dx}$, $-\,\frac{d\chi}{dy}$, $-\,\frac{d\chi}{dz}$ (by (4))
+2	236	value of $\mathfrak{A}$	$\frac{1}{\mu}$	$\mu$ (by the errata to (5), p.~235)
+2	238	electric volume-density	$S\nabla\mathfrak{D}$	$-S\nabla\mathfrak{D}$ (by (J), p.~233)
 2	247	(9)	$+\,b\beta)+c\gamma)$	$+\,b\beta+c\gamma)$
 2	254	before (13)	$\frac{dP_{yx}}{dx}+\frac{dP_{zx}}{dx}$	$\frac{dP_{yx}}{dy}+\frac{dP_{zx}}{dz}$
 2	254	(15), last line	$P_{yz}=\frac{1}{4\pi}b\alpha$	$P_{yx}=\frac{1}{4\pi}b\alpha$
 2	256	second line for $X$, last bracket	$-\,\gamma\frac{d\alpha}{dz}$	$+\,\gamma\frac{d\alpha}{dz}$
+2	269	(27)	$\int_0^\infty$	$-\int_0^\infty$ (by (26))
+2	270	value of $r^2$	no term with $y$	$+\,y^2$
+2	270	$\int_0^\infty\frac{d\tau}{r}$, and $\Omega$	$\frac{1}{Q}$	$-\frac{1}{Q}$
+2	270	$Z$ for $\mathfrak{u}=0$	$\frac{1}{4c^2}\frac{\mathfrak{w}}{R+\mathfrak{w}}$	$-\frac{1}{4c^2}\frac{\mathfrak{w}}{R-\mathfrak{w}}$
 2	273	(13)	$\frac{d}{dr}\left(r\frac{d\chi}{dr}\right)$	$r\frac{d}{dr}\left(r\frac{d\chi}{dr}\right)$
+2	274	(25)	$z-\frac{R}{\omega}\theta$	$z+\frac{R}{\omega}\theta$ (by (24))
+2	274	(26)	$\int\frac{\omega}{R}P\,d\zeta$	$\int\frac{\omega}{R}P\,dz$, with $\zeta$ constant
 2	277	Art. 672, last formula	$\phi=\frac{3}{8\pi}Ma\cos\theta$	$\phi=-\frac{3}{8\pi}Ma\cos\theta$
+2	278	first value of $\phi$ for the second degree	$\frac{5}{12\pi}A$	$-\frac{5}{12\pi}A$
+2	279	(4)	$F=-I\frac{dV}{dy}$, $G=I\frac{dV}{dx}$	$F=I\frac{dV}{dy}$, $G=-I\frac{dV}{dx}$
+2	280	(12)	$4\pi z$	$-4\pi z$ (by (3), p.~279)
 2	282	(22), first term	$\frac{c_2+l-r}{c_2}$	$\frac{c_1+l-r}{c_1}$
+2	283	(29), twice	$18\pi\kappa$	$12\pi\kappa$
+2	287	(10)	$2C\theta$	$-2C\theta$ (by (9))
+2	289	(22), the two terms with $4a_2^4$ and $4a_2'^4$	no factor	factors $\mu$ and $\mu'$ (besides the change in the errata)
 2	289	(25)	$\log\frac{c^2}{a_1a_1'}$	$\log\frac{b^2}{a_1a_1'}$
+2	290	(26)	$\log\left(\frac{(a_1+a_2)^2}{a_1a_2}+\frac{1}{2}\right)$	$\log\frac{(a_1+a_2)^2}{a_1a_2}+\frac{1}{2}$
 2	292	(7)	$\frac{\pi}{\rho}\frac{dT_1}{dt}$	$\frac{\pi}{\rho}\frac{1}{2^2}\frac{dT_1}{dt}$
+2	295	(2), the three terms with $\tan^{-1}$	no factor	factor 2
+2	298	round wires near the wire	less, by $2\times(.01971)$	more, by $2\times(.01691)$ (slip of the author)
+2	298	the two formulas	$0.11835$	$0.15497$
 2	300	second series	$\frac{z^i}{z^i}$	$\frac{c^i}{z^i}$
+2	302	note, first term of $\omega'$	$Q_i(\alpha)$	$Q_1(\alpha)$
+2	302	second formula for $M$	$Q'(\alpha_1)\int Q(\alpha_2)$, $Q_i'(\alpha_1)\int Q(\alpha_2)$	$Q_1'(\alpha_1)\int Q_1(\alpha_2)$, $Q_i'(\alpha_1)\int Q_i(\alpha_2)$
+2	302	last formula	$Q_i'\,)\alpha_2)$	$Q_i'(\alpha_2)$
 2	305	second line for $\overline{P}$	$\frac{1}{960}$	$\frac{1}{1920}$
+2	306	value of $M$	$\left(c-\frac{2}{c}\right)F+\frac{2}{c}E$	$\left(\frac{2}{c}-c\right)F-\frac{2}{c}E$
+2	307	both values of $M$	$4\pi\sqrt{Aa}$	$8\pi\sqrt{Aa}$
+2	307	values of $A$ and $m$	$\frac{1}{16\pi^2}$, $4\pi a$	$\frac{1}{64\pi^2}$, $8\pi a$
+2	309	surface-integral of the force	$\frac{1}{\rho^2}\sin\theta\,ds\,d\theta\,d\rho$ $=\{\log 8a-\log c-2\}\,ds$	$\frac{1}{\rho}\sin\theta\,ds\,d\theta\,d\rho$ $=2\{\log 4a-\log c-1\}\,ds$
+2	309	after it	the annular space may be neglected	it takes off $2(1-\log 2)\,ds$, and so the value of $M_{ac}$ is right
+2	311	first set of conditions, last line	$(n-1)(n-2)A_n'$ $+\,n(n-1)A_{n+1}'$ $+\,2.3A_n''+2.3A_{n+1}''$	$(n-2)(n-3)A_n'$ $+\,(n-1)(n-2)A_{n+1}'$ $+\,3.4A_n''+3.4A_{n+1}''$
 2	316	Art. 710, first formula	$G_2g_2Q_1'(\theta)$	$G_2g_2Q_2'(\theta)$
-2	325	Art. 720, second formula	$\frac{N}{Yy^2}$, $x^3-a_1^3$	$\frac{N}{Y^2y^2}$, $x^3-a^3$
+2	317	factor for $\theta=0$	$1-\frac{1}{2}\frac{l^2}{A^2}$	$1-3\frac{l^2}{A^2}$
+2	317	factor for the place of the magnet	$\frac{3}{2}$	$\frac{3}{4}$
+2	319	value of $p$	$\frac{32}{49x}\frac{7x-6}{(5x-4)^3}$	$\frac{49x}{32}\frac{(5x-4)^3}{7x-6}$
+2	319	the two ranges of $p$	as printed	interchanged
+2	320	value of $G_1$	$\frac{120}{C}$	$\frac{240\pi}{C}$
+2	320	value of $\omega$	$+\,\frac{11}{7}$	$-\,\frac{11}{7}$
+2	333	value of $\omega$	$+\,\frac{11}{7}$	$-\,\frac{11}{7}$
 2	337	Art. 732	$k$ times its velocity	$2k$ times its velocity
 2	341	Art. 740	amplitude $\alpha$	amplitude $c$
 2	349	(21)	$-ve^{-\lambda}$	$-v_0e^{-\lambda}$
 2	349	(27)	$KQ-\theta_3e^{-2\lambda}$	$KQ+\theta_3e^{-2\lambda}$
+2	349	last line	a positive current	a negative current
+2	350	(34)	$-KQ-e^{-\lambda}\theta_2$	$KQ-e^{-\lambda}\theta_2$ (by (35))
+2	351	effect of a force	$e^{\phi\tan}{}_{\beta}$	$e^{\phi\tan\beta}$
 2	359	after (9)	Art. 768	Art. 748
+2	360	(3)	$\pi Gg$	$\pi Gg_1$
 2	365	(8), numerator	$Mg(\omega-\dot\phi)$	$MG(\omega-\dot\phi)$
+2	366	after (12)	the value of $n$	the value of $n^2$
+2	366	(13)	$=MH(\ldots)$	$=2MH(\ldots)$ (by (11))
 2	373	Art. 774	$\pi=\frac{H}{G}\tan\phi$	$\gamma=\frac{H}{G}\tan\phi$
+2	376	(4), denominator	$(c+a)(\gamma+\alpha)$	$(c+\alpha)(\gamma+a)$
 2	376	(5)	$\frac{t}{2(R_1+R_2)}$	$\frac{T}{2(R_1+R_2)}$
 2	379	before (8)	in equation (8)	in equation (6)
+2	381	(6)	$x=MCn\ldots$	$x=-MCn\ldots$ (by (3))
+2	381	(7)	$\dot{x}\frac{d}{d\theta}(M\cos\theta)$	$-\dot{x}\frac{d}{d\theta}(M\cos\theta)$
+2	381	after (12)	$\tau^2$ is the value of $C^2L^2$	$\tau^2$ is the value of $CL$
 2	387	Art. 786	Art. 793	Art. 784
 2	389	(16)	$w=\frac{K}{4\pi}R$	$h=\frac{K}{4\pi}R$
 2	390	(18), third equation	$\frac{d^2F}{dt^2}$	$\frac{d^2H}{dt^2}$
+2	393	(2), terms with $\Psi$	$-\frac{d^2\Psi}{dx\,dt}$, \&c.	$+\frac{d^2\Psi}{dx\,dt}$, \&c.
+2	393	(5), terms with $\Psi''$	$-V\Psi''\frac{l}{a^2}$, \&c.	$+V\Psi''\frac{l}{a^2}$, \&c. (by (7))
 2	393	(5), third line	$\frac{n}{b^2}$	$\frac{n}{c^2}$
+2	410	(4), factor of $\dot\eta$	$\frac{d\alpha}{dz}-\frac{d\gamma}{dy}$	$\frac{d\alpha}{dz}-\frac{d\gamma}{dx}$
+2	411	(10), (11)	$C\gamma$	$2C\gamma$ (by (18))
 2	411	(16)	$r^2(A_0q^2-\ldots)$, $r^2Q$	$\frac{1}{2}r^2(A_0q^2-\ldots)$, $\frac{1}{2}r^2Q$
 2	411	before (17)	Art. 820, equation (6)	Art. 819, equation (6)
 2	412	(24) and (25)	$4\pi C$	$4\pi^2C$
+2	412	after (24)	half a wave-length	$\frac{1}{\pi}$ of half a wave-length
 2	413	last line	Art. 826, equations (10), (11)	Art. 827, equations (10), (11)
+2	426	(1), (2)	$-\,ii'$, $+\,ii'$	$+\,ii'$, $-\,ii'$ (by (39), p.~160)
+2	428	(16)	$\frac{1}{c^2}\sum$	$-\frac{1}{c^2}\sum$ (by (19))
 2	430	note	\textit{inbesondere}	\textit{insbesondere}
 2	431	Art. 855	$\cos e$	$\cos\epsilon$
+2	434	(27), term with $v'$	$\frac{dv'}{ds}$	$\frac{dv'}{ds'}$
+2	434	(27)	two terms are missing	$2v\frac{d^2r}{ds\,dt}$, $2v'\frac{d^2r}{ds'\,dt}$ (slip of the author)
+2	434	(29), (30)	a term is missing	with $2i\frac{d^2r}{ds\,dt}$; (31) is right for closed circuits
 2	440	Index, Electric displacement	328--324	328--334
 2	443	Index	Quinke; crcularly-polarized	Quincke; circularly-polarized
 2	444	Index	Thalèn	Thalén

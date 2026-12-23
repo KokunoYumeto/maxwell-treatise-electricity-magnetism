@@ -418,6 +418,7 @@ volume	page	step	typed text	text of this edition	remark
 1	120	conversion	a surface-density <math>\rho</math> at every	a surface-density <math>\sigma</math> at every	
 1	121	reading	Bodies`, \textit{Cambridge	Bodies,' \textit{Cambridge	
 1	121	reading	R^{2}dS\]	R^{2}dS.\]	
+1	121	reading	is the surface- density	is the surface-density	
 1	122	conversion	<math>S_1</math> and <math>S_1</math> respectively	<math>S_1</math> and <math>S_2</math> respectively	
 1	122	reading	R_{2}^{2}\]	R_{2}^{2},\]	
 1	123	conversion	<math>E_1</math> and <math>E_1</math>, we described	<math>E_1</math> and <math>E_2</math>, we described	
@@ -461,6 +462,7 @@ volume	page	step	typed text	text of this edition	remark
 1	150	reading	(B-A)\frac{z}{c}\]	(B-A)\frac{z}{c}.\]	
 1	150	reading	\[4\pi\sigma=R=\frac{A-B}{c}\]	\[4\pi\sigma=R=\frac{A-B}{c}.\]	
 1	150	reading	-R=\frac{B-A}{c}\]	-R=\frac{B-A}{c}.\]	
+1	150	reading	$B$, the surface- density	$B$, the surface-density	
 1	151	conversion	th> denned by 	th> defined by 	
 1	152	reading	=q(B-A)\]	=q(B-A).\]	
 1	152	reading	\frac{KS}{4\pi c}(B-A)\]	\frac{KS}{4\pi c}(B-A).\]	
@@ -888,6 +890,7 @@ volume	page	step	typed text	text of this edition	remark
 1	275	reading	\[Q=V'a\]	\[Q=V'a,\]	
 1	275	reading	\[V+V'=0\]	\[V+V'=0,\]	
 1	276	conversion	arth s su	arth's su	
+1	278	reading	to the surface- density	to the surface-density	
 1	279	reading	AC-CD-BC)\]	AC-CD-BC),\]	
 1	279	reading	BC-CD-AC)\]	BC-CD-AC),\]	
 1	279	reading	V(AD+BD-CD)\]	V(AD+BD-CD).\]	
@@ -1000,6 +1003,7 @@ volume	page	step	typed text	text of this edition	remark
 1	375	reading	\rho= Ce^{-\frac{{t}}{{T}}} &&\tag*{(5)}	\rho= Ce^{-\frac{{t}}{{T}}}. &&\tag*{(5)}	
 1	375	reading	resistance $r$ be introduced	resistance $r_1$ be introduced	
 1	375	reading	\frac{{E_0-E}}{{r}}	\frac{{E_0-E}}{{r_1}}	
+1	375	reading	\rho = Ce^{-\frac{{4\pi}}{{Kr}}};	\rho = Ce^{-\frac{{4\pi}}{{Kr}}t};	
 1	376	reading	for a time $t_l,$	for a time $t_1,$	
 1	376	reading	:$X_l,\, X_2,$	$X_1,\, X_2,$	
 1	376	reading	:$p_1,\, p_2,$	$p_1,\, p_2,$	
@@ -1124,11 +1128,13 @@ volume	page	step	typed text	text of this edition	remark
 2	17	reading	volume-integrals \textit{lK}, \textit{mK} and \textit{nK}	volume-integrals $lK$, $mK$ and $nK$	
 2	17	reading	R' = R - L(ly' + mx')	R' = R - K(ly' + mx')	
 2	17	reading	3 P \eta \zeta}{r^5}. \tag*{(14)}\]	3 P \eta \zeta}{r}. \tag*{(14)}\]	
+2	17	reading	- \frac{\xi^2(2L-M-N)	+ \frac{\xi^2(2L-M-N)	
 2	19	conversion	arth s su	arth's su	
 2	21	reading	distribution of magnetic matter, partly	distribution of 'magnetic matter,' partly	
 2	21	reading	diffused through⏎out	diffused throughout	
 2	22	conversion	''I''for	<math>I</math> for	
 2	22	reading	and --$I$ for	and $-I$ for	
+2	22	reading	surface-⏎density	surface-density	
 2	23	reading	$\alpha$, $\beta$, $\gamma$, derived	$\alpha$, $\beta$ and $\gamma$, derived	
 2	23	reading	denote it by $\mathfrak{A}$	denote it by $\mathfrak{H}$	
 2	23	reading	$b$ is made $4 \pi I$.	$b$ is made infinite, is $4 \pi I$.	
@@ -1158,6 +1164,7 @@ volume	page	step	typed text	text of this edition	remark
 2	36	reading	\[\Omega = \iint{\frac{1}{r^2} \cos \theta	\[\Omega = \iint{\frac{1}{r^2} \phi \cos \theta	
 2	36	reading	\Omega1 + 4	\Omega_1 + 4	
 2	37	reading	\int{\phi} -	\int{d\phi} - 	
+2	38	reading	of a line- integration	of a line-integration	
 2	39	reading	make with $PQ$ respect⏎ively	make with $PQ$ respectively	
 2	39	reading	and $\theta$' be the angles	and $\theta'$ be the angles	
 2	39	reading	$\theta$', and $\phi$	$\theta'$, and $\phi$	
@@ -1165,6 +1172,7 @@ volume	page	step	typed text	text of this edition	remark
 2	39	reading	\cos\theta = \frac{dr}{ds\sigma}	\cos\theta' = \frac{dr}{d\sigma}	
 2	39	reading	\left(\frac{d^2}{dsd\sigma}\right)^2	\left(\frac{d^2r}{dsd\sigma}\right)^2	
 2	39	reading	r^3 domega =	r^3 d\omega =	
+2	39	reading	$r^{2}$$d$$\omega$	$r^2\,d\omega$	
 2	40	reading	zero if A is	zero if $A$ is	
 2	41	conversion	<ref>Fixed typo in the second term in the second line, see [[Page:A Treatise on Electricity and Magnetism - Volume 2.djvu/31|Errata, page 1]].</ref>		
 2	41	reading	F \int{	F = \int{	
@@ -1420,6 +1428,7 @@ volume	page	step	typed text	text of this edition	remark
 2	137	reading	the displacement $dx$ makes	the displacement $\delta x$ makes	
 2	140	comparison	s_2</math>.⏎⏎{{rh|If we make	s_2</math>.⏎{{rh|If we make	paragraph
 2	142	reading	the bottom; towards	the bottom towards	
+2	144	reading	surface-⏎integral	surface-integral	
 2	150	reading	\overline{C_1 B_1})\, bc	\overline{C_1 B_2})\, bc	
 2	151	reading	A^\prime P^\prime = s^\prime \\	A^\prime P^\prime = s^\prime, \\	
 2	152	comparison	l^\prime (x^\prime - z )	l^\prime (x^\prime - x )	
@@ -1605,6 +1614,7 @@ volume	page	step	typed text	text of this edition	remark
 2	231	reading	\frac{d\alpha}{dy}.\\	\frac{d\alpha}{dy},\\	
 2	231	reading	$u$, $v$ and $w$	$u$, $v$, and $w$	
 2	231	reading	come to the electro-magnetic	come to the electromagnetic	
+2	231	reading	line-⏎integral	line-integral	
 2	232	reading	electromotive force⏎$\mathfrak{E}$, .	electromotive force⏎$\mathfrak{E}$.	
 2	232	reading	operating on the vector $\mathfrak{E}$, .	operating on the vector $\mathfrak{E}$.	
 2	233	reading	true current \& in	true current $\mathfrak{C}$ in	
@@ -1769,11 +1779,11 @@ volume	page	step	typed text	text of this edition	remark
 2	302	reading	(-)^8 \frac{1.3 \ldots	(-)^s \frac{1.3 \ldots	
 2	302	reading	$a_1$ the angle	$\alpha_1$ is the angle	
 2	302	reading	and $a_2$ the angle	and $\alpha_2$ the angle	
-2	302	reading	Q_i^\prime )a_2)	Q_i^\prime )\alpha_2)	
 2	302	reading	(Q_1 (\alpha) \cos \alpha - Q_{i-1}	(Q_i (\alpha) \cos \alpha - Q_{i-1}	
 2	302	reading	Q_a (\alpha)	Q_i (\alpha)	
 2	302	reading	than $c$ respectively	than c respectively	misprint of the book, restored
 2	302	reading	$.Expanding	$. Expanding	
+2	302	reading	Q_i^\prime )a_2)\right.\]	Q_i^\prime )\alpha_2)\right \}.\]	
 2	303	reading	\sin 2 \alpha_1	\sin^2 \alpha_1	
 2	303	reading	Q_2^\prime = 2 \mu	Q_2^\prime = 3 \mu	
 2	305	comparison	\frac{1}{21} \left (	\frac{1}{24} \left (	
